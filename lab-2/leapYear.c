@@ -22,6 +22,5 @@ int main(void){
     else{
         printf("Not a leap year\n");
     }
-
     return 0;
 }
