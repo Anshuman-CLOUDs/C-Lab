@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Keep all folders so Git can look inside them
+!*/
+
+# Keep all .c source files everywhere
+!*.c
+
+# Always keep README and .gitignore
+!README.md
+!.gitignore
+
+# Still ignore VS Code settings and macOS debug folders
+.vscode/
+*.dSYM/
