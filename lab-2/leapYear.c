@@ -3,7 +3,7 @@
 
 int main(void){
     int year;
-    printf("Enter the year: ");
+    printf("Enter a year: ");
     scanf("%d", &year);
     if (year % 4 == 0)
     {
